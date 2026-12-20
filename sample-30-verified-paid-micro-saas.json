@@ -84,7 +84,7 @@
     "name": "Speechma",
     "domain": "speechma.com",
     "url": "https://speechma.com/",
-    "pricing_url": "https://speechma.com/",
+    "pricing_url": "https://speechma.com/api/#pricing",
     "starting_price": "$9/mo",
     "billing_model": "Monthly",
     "build_difficulty": "Extension / Plugin",

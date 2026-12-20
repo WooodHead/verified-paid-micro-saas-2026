@@ -65,3 +65,7 @@ Browse the interactive filterable preview and unlock all **500 verified solo-bui
 ## Companion Open Dataset
 
 - **[Paid Chrome Extensions & US Paid iOS Apps Opportunity Dataset (2026)](https://github.com/WooodHead/paid-chrome-extensions-ios-apps-2026)** — 30-row MIT open sample + Python analyzer highlighting high-demand paid extensions & iOS apps rated below 4.2★ ([Full 300-row database](https://windseed.app/app-niches-database)).
+
+## Tested Tooling & Cost Guides
+
+- [Firecrawl vs DIY Playwright Web Scrapers (2026 Cost Breakdown)](https://windseed.app/blog/firecrawl-vs-diy-web-scrapers-ai-agents-2026) — verified 2026 credit pricing, 10,000-page worked cost comparison, and companion AI workflow stack *(disclosure: includes partner links)*.

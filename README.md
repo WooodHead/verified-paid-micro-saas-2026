@@ -2,7 +2,7 @@
 
 A curated, audited dataset of **real paying micro-SaaS tools, static web utilities, and browser extensions** that a solo developer can realistically build and monetize — filtered from 31,600+ commercial domains with mega-corporations removed.
 
-- **Free 30-product sample:** [Download CSV or JSON](https://github.com/WooodHead/verified-paid-micro-saas-2026/releases/tag/sample-v1.1).
+- **Free 30-product sample:** [Download CSV or JSON](https://github.com/WooodHead/verified-paid-micro-saas-2026/releases/tag/sample-v1.2).
 - **Interactive Preview & Full 500-Product CSV/JSON**: [https://windseed.app/niche-database](https://windseed.app/niche-database)
 - **Both full datasets:** [WindSeed early-bird pass](https://windseed.app/niche-database?utm_source=github&utm_medium=readme&utm_campaign=first_sale&utm_content=verified-paid-micro-saas-2026) · $9 one time for 500 micro-SaaS listings and 300 app and extension listings.
 - **License**: MIT (sample data + analysis scripts)
@@ -34,9 +34,9 @@ Most "SaaS ideas" lists on the internet recycle unvalidated guesses or billion-d
 | 4 | [HyperSKU](https://www.hypersku.com/) | `$10/mo` | Monthly | Extension / Plugin | 4.08 | [Pricing](https://www.hypersku.com/pricing/) |
 | 5 | [awork](https://www.awork.com/) | `£5/mo` | Monthly / Yearly | Static Frontend | 4.94 | [Pricing](https://www.awork.com/pricing) |
 | 6 | [Speechma](https://speechma.com/) | `$9/mo` | Monthly | Extension / Plugin | 2.66 | [API pricing](https://speechma.com/api/#pricing) |
-| 7 | [Scenario](https://www.scenario.com/features/pixelate/) | `$10/mo` | Monthly | Static Frontend | 5.71 | [Pricing](https://www.scenario.com/) |
-| 8 | [2FAS](https://2fas.com/) | `$9.99/yr` | Yearly | Extension / Plugin | 5.79 | [Pricing](https://2fas.com/) |
-| 9 | [Thorsten Ball](https://interpreterbook.com/) | `$29/mo` | Subscription | Static Frontend | 5.14 | [Pricing](https://interpreterbook.com/) |
+| 7 | [Scenario](https://www.scenario.com/features/pixelate/) | `$15/mo` | Monthly / Yearly | Static Frontend | 5.71 | [Pricing](https://www.scenario.com/pricing) |
+| 8 | [2FAS Pass](https://2fas.com/) | `$9.99/yr` | Yearly | Extension / Plugin | 5.79 | [Pricing](https://2fas.com/pass/pricing/) |
+| 9 | [Writing An Interpreter In Go](https://interpreterbook.com/) | `$29` | One-time | Static Frontend | 5.14 | [Pricing](https://interpreterbook.com/#buy) |
 | 10 | [Sup Dropshipping - Supdropshipping](https://www.supdropshipping.com/) | `$19.9/mo` | Monthly | Extension / Plugin | 4.72 | [Pricing](https://www.supdropshipping.com/pricing/) |
 | 11 | [Leelo](https://leelo-ai.com/) | `$9` | One-time | Extension / Plugin | 4.52 | [Pricing](https://leelo-ai.com/) |
 | 12 | [Startup Stash](https://startupstash.com/) | `$99` | One-time | Static Frontend | 5.98 | [Pricing](https://startupstash.com/get-listed/) |

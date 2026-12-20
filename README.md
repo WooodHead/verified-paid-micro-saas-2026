@@ -1,0 +1,59 @@
+# Verified Solo-Buildable Paid Micro-SaaS & Extensions Dataset (2026)
+
+A curated, audited dataset of **real paying micro-SaaS tools, static web utilities, and browser extensions** that a solo developer can realistically build and monetize — filtered from 31,600+ commercial domains with mega-corporations removed.
+
+- **Interactive Preview & Full 500-Product CSV/JSON**: [https://windseed.app/niche-database](https://windseed.app/niche-database)
+- **License**: MIT (sample data + analysis scripts)
+- **Last Verified**: 2026-12-20
+
+## Why This Dataset Exists
+
+Most "SaaS ideas" lists on the internet recycle unvalidated guesses or billion-dollar companies. Every entry in this benchmark was verified against live public pricing pages, deduplicated by root domain, filtered to solo-achievable technical architectures (`Extension / Plugin` and `Static Frontend`), and enriched with Open PageRank (OPR) and Tranco traffic signals.
+
+## 2026 Benchmark Summary (Full 500-Product Audit)
+
+| Segment | Count | Share |
+| :--- | ---: | ---: |
+| Browser Extensions & Platform Plugins | 256 | 51.2% |
+| Static Frontend & Local Web Tools | 244 | 48.8% |
+| Monthly / Subscription Billing | 367 | 73.4% |
+| One-Time Payment Products | 95 | 19.0% |
+| Annual-Only Products | 38 | 7.6% |
+
+## Free Sample: Top 15 Verified Products (30 Full Rows in CSV/JSON)
+
+| # | Product | Starting Price | Billing | Build Type | OPR | Pricing Evidence |
+| ---: | :--- | :--- | :--- | :--- | ---: | :--- |
+| 1 | [Bizprofile](https://www.bizprofile.net/) | `$15/mo` | Monthly / Yearly | Static Frontend | 4.07 | [Pricing](https://www.bizprofile.net/pricing) |
+| 2 | [Aqurate.ai](https://aqurate.ai/) | `€49/mo` | Monthly | Extension / Plugin | 3.59 | [Pricing](https://aqurate.ai/) |
+| 3 | [ExRx.net](https://exrx.net/) | `$7.00/yr` | Yearly | Static Frontend | 5.6 | [Pricing](https://exrx.net/Premium) |
+| 4 | [HyperSKU](https://www.hypersku.com/) | `$10/mo` | Monthly | Extension / Plugin | 4.08 | [Pricing](https://www.hypersku.com/pricing/) |
+| 5 | [awork](https://www.awork.com/) | `£5/mo` | Monthly / Yearly | Static Frontend | 4.94 | [Pricing](https://www.awork.com/pricing) |
+| 6 | [Speechma](https://speechma.com/) | `$9/mo` | Monthly | Extension / Plugin | 2.66 | [Pricing](https://speechma.com/) |
+| 7 | [Scenario](https://www.scenario.com/features/pixelate/) | `$10/mo` | Monthly | Static Frontend | 5.71 | [Pricing](https://www.scenario.com/) |
+| 8 | [2FAS](https://2fas.com/) | `$9.99/yr` | Yearly | Extension / Plugin | 5.79 | [Pricing](https://2fas.com/) |
+| 9 | [Thorsten Ball](https://interpreterbook.com/) | `$29/mo` | Subscription | Static Frontend | 5.14 | [Pricing](https://interpreterbook.com/) |
+| 10 | [Sup Dropshipping - Supdropshipping](https://www.supdropshipping.com/) | `$19.9/mo` | Monthly | Extension / Plugin | 4.72 | [Pricing](https://www.supdropshipping.com/pricing/) |
+| 11 | [Leelo](https://leelo-ai.com/) | `$9` | One-time | Extension / Plugin | 4.52 | [Pricing](https://leelo-ai.com/) |
+| 12 | [Startup Stash](https://startupstash.com/) | `$99` | One-time | Static Frontend | 5.98 | [Pricing](https://startupstash.com/get-listed/) |
+| 13 | [Fabric](https://fabric.so/) | `$8/mo` | Monthly / Yearly | Extension / Plugin | 4.21 | [Pricing](https://fabric.so/pricing-and-plans-for-teams) |
+| 14 | [AskYourPDF](https://askyourpdf.com/) | `$11.99/mo` | Monthly / Yearly | Extension / Plugin | 5.44 | [Pricing](https://askyourpdf.com/pricing) |
+| 15 | [FoundrList](https://foundrlist.com/) | `$10` | One-time | Static Frontend | 5.95 | [Pricing](https://foundrlist.com/) |
+
+## Files Included
+
+- `sample-30-verified-paid-micro-saas.csv` — 30 verified solo-buildable paid products (CSV)
+- `sample-30-verified-paid-micro-saas.json` — Same 30 verified records in structured JSON
+- `analyze.py` — Zero-dependency Python CLI to summarize pricing models, categories, and difficulty scores
+
+## Quick Start
+
+```bash
+python3 analyze.py
+```
+
+## Full 500-Product Dataset (CSV + JSON)
+
+Browse the interactive filterable preview and unlock all **500 verified solo-buildable paid micro-SaaS products** (CSV + JSON, Excel & Notion ready) at:
+
+**[https://windseed.app/niche-database](https://windseed.app/niche-database)**

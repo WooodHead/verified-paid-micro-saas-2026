@@ -3,6 +3,7 @@
 A curated, audited dataset of **real paying micro-SaaS tools, static web utilities, and browser extensions** that a solo developer can realistically build and monetize — filtered from 31,600+ commercial domains with mega-corporations removed.
 
 - **Interactive Preview & Full 500-Product CSV/JSON**: [https://windseed.app/niche-database](https://windseed.app/niche-database)
+- **Both full datasets:** [WindSeed early-bird pass](https://windseed.app/pricing?utm_source=github&utm_medium=readme&utm_campaign=first_sale&utm_content=verified-paid-micro-saas-2026) · $9 one time for 500 micro-SaaS listings and 300 app and extension listings.
 - **License**: MIT (sample data + analysis scripts)
 - **Last Verified**: 2026-12-20
 

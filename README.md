@@ -24,6 +24,12 @@ Most "SaaS ideas" lists on the internet recycle unvalidated guesses or billion-d
 
 [Order a current-price check for up to ten SaaS competitors ($36.25)](https://promotedby.ai/marketplace/verify-pricing-for-ten-saas-competitors-with-sou-y9j3). The CSV includes prices, billing terms, official sources, and the date checked. [See a three-row pricing check](pricing-check-example.csv). PromotedBy takes Base USDC for this service. [Order on WURK ($32.22)](https://wurk.fun/store/fa3e30dd-a092-4262-aedb-5e24a50683e0) for delivery within one day after funding and receipt of the URLs.
 
+### What will a client form without vendor branding cost at 5,000 responses a month?
+
+The [free sample and scope](https://windseed-pricing-access.stairbook.workers.dev/) show why multiplying the displayed monthly price by twelve can miss the actual annual bill. The full report compares ten paid plans from Tally, Fillout, HeyForm, Typeform and Youform at 1,000, 5,000 and 10,000 responses per month. It includes official price links and separates published totals from calculations.
+
+The [20 December 2026 JSON edition](https://windseed-pricing-access.stairbook.workers.dev/v1/form-builder-prices) costs **0.05 USDC on Base** per download. A normal GET returns a free HTTP 402 quote. An x402 client can accept the quote to buy the file. Each paid call returns the same report.
+
 ## Free Sample: Top 15 Verified Products (30 Full Rows in CSV/JSON)
 
 | # | Product | Starting Price | Billing | Build Type | OPR | Pricing Evidence |

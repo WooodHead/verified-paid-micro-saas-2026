@@ -22,7 +22,7 @@ Most "SaaS ideas" lists on the internet recycle unvalidated guesses or billion-d
 | One-Time Payment Products | 95 | 19.0% |
 | Annual-Only Products | 38 | 7.6% |
 
-[Order a current-price check for up to ten SaaS competitors ($36.25)](https://promotedby.ai/marketplace/verify-pricing-for-ten-saas-competitors-with-sou-y9j3). The CSV includes prices, billing terms, official sources, and the date checked. PromotedBy takes Base USDC for this service.
+[Order a current-price check for up to ten SaaS competitors ($36.25)](https://promotedby.ai/marketplace/verify-pricing-for-ten-saas-competitors-with-sou-y9j3). The CSV includes prices, billing terms, official sources, and the date checked. [See a three-row pricing check](pricing-check-example.csv). PromotedBy takes Base USDC for this service.
 
 ## Free Sample: Top 15 Verified Products (30 Full Rows in CSV/JSON)
 

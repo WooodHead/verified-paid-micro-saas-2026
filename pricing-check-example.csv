@@ -1,0 +1,4 @@
+product,plan,currency,displayed_monthly_amount,billing_period,amount_billed_each_period,official_source,checked_utc_date,notes
+Tally,Pro,USD,29,monthly,29,https://tally.so/pricing,2026-12-20,Monthly option selected.
+Tally,Pro,USD,24,annual,,https://tally.so/pricing,2026-12-20,Rounded monthly amount shown when yearly billing is selected.
+Fillout,Starter,USD,15,annual,180,https://www.fillout.com/pricing,2026-12-20,"The page displays $15 per month, with $180 billed annually."

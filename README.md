@@ -57,3 +57,7 @@ python3 analyze.py
 Browse the interactive filterable preview and unlock all **500 verified solo-buildable paid micro-SaaS products** (CSV + JSON, Excel & Notion ready) at:
 
 **[https://windseed.app/niche-database](https://windseed.app/niche-database)**
+
+## Companion Open Dataset
+
+- **[Paid Chrome Extensions & US Paid iOS Apps Opportunity Dataset (2026)](https://github.com/WooodHead/paid-chrome-extensions-ios-apps-2026)** — 30-row MIT open sample + Python analyzer highlighting high-demand paid extensions & iOS apps rated below 4.2★ ([Full 300-row database](https://windseed.app/app-niches-database)).

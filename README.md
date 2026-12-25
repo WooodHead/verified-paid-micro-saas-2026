@@ -4,7 +4,7 @@ A curated, audited dataset of **real paying micro-SaaS tools, static web utiliti
 
 - **Free 30-product sample:** [Download CSV or JSON](https://github.com/WooodHead/verified-paid-micro-saas-2026/releases/tag/sample-v1.2).
 - **Interactive Preview & Full 500-Product CSV/JSON**: [https://windseed.app/niche-database](https://windseed.app/niche-database)
-- **Full 500-row CSV + JSON:** [WindSeed Micro-SaaS Database](https://windseed.app/niche-database?utm_source=github&utm_medium=readme&utm_campaign=first_sale&utm_content=verified-paid-micro-saas-2026) · $12 one-time ($9 with code `WELCOME25`), or unlock both 2026 CSV datasets + 120+ tools with All-Access ($19/mo or $74.25/yr with `WELCOME25`).
+- **Full 500-row CSV + JSON:** [WindSeed Micro-SaaS Database](https://windseed.app/niche-database?from=gh-micro-saas-repo) · **`$9` one-time** (`WELCOME25` auto-applied at checkout, `$12` reg.), or unlock both 2026 CSV datasets + 128 tools with All-Access (`$19/mo` or `$74.25/yr` with `WELCOME25`).
 - **License**: MIT (sample data + analysis scripts)
 - **Last Verified**: 2026-12-20
 

@@ -3,8 +3,8 @@
 A curated, audited dataset of **real paying micro-SaaS tools, static web utilities, and browser extensions** that a solo developer can realistically build and monetize — filtered from 31,600+ commercial domains with mega-corporations removed.
 
 - **Free 30-product sample:** [Download CSV or JSON](https://github.com/WooodHead/verified-paid-micro-saas-2026/releases/tag/sample-v1.2).
-- **Interactive Preview & Full 500-Product CSV/JSON**: [https://windseed.app/niche-database](https://windseed.app/niche-database)
-- **Full 500-row CSV + JSON:** [WindSeed Micro-SaaS Database](https://windseed.app/niche-database?from=gh-micro-saas-repo) · **`$9` one-time** (`WELCOME25` auto-applied at checkout, `$12` reg.), or unlock both 2026 CSV datasets + 128 tools with All-Access (`$19/mo` or `$74.25/yr` with `WELCOME25`).
+- **Live App Store & Extension Opportunities (200 OK)**: [https://windseed.app/app-niches-database?utm_source=github&utm_medium=readme&utm_campaign=vpms_2026](https://windseed.app/app-niches-database?utm_source=github&utm_medium=readme&utm_campaign=vpms_2026)
+- **Live SaaS Pricing & Audit Desk (TeardownDesk)**: [https://audit.windtask.com/?utm_source=github&utm_medium=readme&utm_campaign=vpms_2026](https://audit.windtask.com/?utm_source=github&utm_medium=readme&utm_campaign=vpms_2026)
 - **License**: MIT (sample data + analysis scripts)
 - **Last Verified**: 2026-12-20
 
@@ -64,9 +64,9 @@ python3 analyze.py
 
 ## Full 500-Product Dataset (CSV + JSON)
 
-Browse the interactive filterable preview and unlock all **500 verified solo-buildable paid micro-SaaS products** (CSV + JSON, Excel & Notion ready) at:
+Browse live pricing benchmarks and automated SaaS audit tools at:
 
-**[https://windseed.app/niche-database](https://windseed.app/niche-database)**
+**[https://audit.windtask.com/?utm_source=github&utm_medium=readme&utm_campaign=vpms_2026](https://audit.windtask.com/?utm_source=github&utm_medium=readme&utm_campaign=vpms_2026)**
 
 ## Companion Open Dataset
 

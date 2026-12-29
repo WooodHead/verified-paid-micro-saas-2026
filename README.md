@@ -3,7 +3,7 @@
 A curated, audited dataset of **real paying micro-SaaS tools, static web utilities, and browser extensions** that a solo developer can realistically build and monetize — filtered from 31,600+ commercial domains with mega-corporations removed.
 
 - **Free 30-product sample:** [Download CSV or JSON](https://github.com/WooodHead/verified-paid-micro-saas-2026/releases/tag/sample-v1.2).
-- **Live App Store & Extension Opportunities (200 OK)**: [https://windseed.app/app-niches-database?utm_source=github&utm_medium=readme&utm_campaign=vpms_2026](https://windseed.app/app-niches-database?utm_source=github&utm_medium=readme&utm_campaign=vpms_2026)
+- **Live SaaS Pricing & App Store MCP (10 free calls/day · $19)**: [https://marketscope.windseed.app/#pricing](https://marketscope.windseed.app/#pricing)
 - **Live SaaS Pricing & Audit Desk (TeardownDesk)**: [https://audit.windtask.com/?utm_source=github&utm_medium=readme&utm_campaign=vpms_2026](https://audit.windtask.com/?utm_source=github&utm_medium=readme&utm_campaign=vpms_2026)
 - **License**: MIT (sample data + analysis scripts)
 - **Last Verified**: 2026-12-20
@@ -70,7 +70,7 @@ Browse live pricing benchmarks and automated SaaS audit tools at:
 
 ## Companion Open Dataset
 
-- **[Paid Chrome Extensions & US Paid iOS Apps Opportunity Dataset (2026)](https://github.com/WooodHead/paid-chrome-extensions-ios-apps-2026)** — 30-row MIT open sample + Python analyzer highlighting high-demand paid extensions & iOS apps rated below 4.2★ ([Full 300-row database](https://windseed.app/app-niches-database)).
+- **[Paid Chrome Extensions & US Paid iOS Apps Opportunity Dataset (2026)](https://github.com/WooodHead/paid-chrome-extensions-ios-apps-2026)** — 30-row MIT open sample + Python analyzer highlighting high-demand paid extensions & iOS apps rated below 4.2★ (Live APIs on [MarketScope MCP](https://marketscope.windseed.app/#pricing) & [Apify Store](https://apify.com/windseed)).
 
 ## Tested Tooling & Cost Guides
 
